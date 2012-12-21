@@ -1,0 +1,24 @@
+Using EPD
+---------
+
+You need ``git`` on your computer.
+
+Follow Enthought's instructions to install EPD in a user folder.
+
+To install latest version of ``dolo`` got the the ``EPD`` folder and type:
+
+``bin/pip install git+https://github.com/albop/dolo.git
+
+This should work in all recent versions of EPD (>7.3)
+
+If it doesn't work report any error below or in the bugtracker.
+
+
+Errors
+------
+
+
+
+
+
+
