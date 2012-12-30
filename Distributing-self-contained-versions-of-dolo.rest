@@ -17,21 +17,21 @@ py2exe has another advantage: it integrates itself with the distutils system (se
 
 Currently, there is a setup_windows.py file included in dolo. There are still 3 more minor issues to solve:
 
-- the selection of packages to include doesn't work very (we want to include only sympy/yaml). A variant of dolo (solo) was created with the sole target of avoiding this problem.
+- the selection of packages to include doesn't work very well (we would like to include only sympy/yaml). A variant of dolo (solo) was created with the sole target of avoiding this problem.
 - the way we incorporate the windows dll that are used in the python environment is still computer specific
 - for some reason the creation of a single archive doesn't work
 
-Christophe has also used pyinstaller to create its own versions of dolo's compiler.
+Christophe has also used pyinstaller to create its own versions of dolo's compiler. Pyinstaller creates one executable file that runs perfectly on most Windows (Windows XP to Windows 8, in 32 and 64 bits). It includes all the packages and creates a large binary file (~11Mo).
 
 Under Linux
 ===========
 cx_Freeze and Pyinstaller claim to have working solutions in that case. py2exe doesn't cover this case at all. 
-Christophe uses Pyinstaller in RECS. Question: is python supposed to be on the target machine ?
+Christophe uses Pyinstaller in RECS, but was not able to make it work on several machines. Question: is python supposed to be on the target machine ?
 
 Here are some other options for the hosting project
 
 1. include dolo source tree and assume that people have sympy and yaml installed on their system. With a recent version of dolo there shouldn't be any big issue with that approach. End-users need to be friend with their sysadmin.
-2. use python package management to install all dependencies in the python environement. Not easy since there can potentially be many python environments and we need to deal with potential conflicts.
+2. use python package management to install all dependencies in the python environment. Not easy since there can potentially be many python environments and we need to deal with potential conflicts.
 3. use python's interpreter on the target to : 1/ create a virtualenv 2/ install dolo inside. This would be as simple as calling from an empty directory: ``create_dolo_environment`` and would create a full python environment with dolo installed. It looks very easy to implement and can probably be done in a cross platform way. Like the py2exe option above it requires to create an installation option in dolo to pull only the dependencies needed by the compiler.
 4. assume wine is installed on the system and simply use the windows option. It works very well but it is not realistic that linux users will install wine for that purpose.
 
@@ -46,5 +46,5 @@ Comments:
 Additional targets
 ==================
 - We need to organize a testsuites to see that we don't introduce regressions in the generated matlab files.
-- It should be easy to call dolo's preprocessor from matlab/octave or julia. This involves finding the good dolo executable (.py or not), dealing with file separator and so on, ensuring that environment variables point to the right virtualenv (very tricky uner matlab).
+- It should be easy to call dolo's preprocessor from matlab/octave or julia. This involves finding the good dolo executable (.py or not), dealing with file separator and so on, ensuring that environment variables point to the right virtualenv (very tricky under matlab).
 - We probably want to distribute matlab files that simplify this invocation and matlab files to install dolo from within matlab (consider porting them from RECS)
