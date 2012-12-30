@@ -30,14 +30,14 @@ Christophe uses Pyinstaller in RECS, but was not able to make it work on several
 
 Here are some other options for the hosting project
 
-1. include dolo source tree and assume that people have sympy and yaml installed on their system. With a recent version of dolo there shouldn't be any big issue with that approach. End-users need to be friend with their sysadmin.
+1. include dolo source tree and assume that people have sympy and yaml installed on their system. With a recent version of dolo there shouldn't be any big issue with that approach. End-users need to be friendly with their sysadmin. It is also possible to include sympy and pyyaml as the part we use in these libraries is implemented in pure python (no need to build files)
 2. use python package management to install all dependencies in the python environment. Not easy since there can potentially be many python environments and we need to deal with potential conflicts.
 3. use python's interpreter on the target to : 1/ create a virtualenv 2/ install dolo inside. This would be as simple as calling from an empty directory: ``create_dolo_environment`` and would create a full python environment with dolo installed. It looks very easy to implement and can probably be done in a cross platform way. Like the py2exe option above it requires to create an installation option in dolo to pull only the dependencies needed by the compiler.
 4. assume wine is installed on the system and simply use the windows option. It works very well but it is not realistic that linux users will install wine for that purpose.
 
 Comments:
 - option 1. is very easy and works *now* (nothing to be done). Using git submodule it is possible to include a specific commit of dolo. However end-users are required to install manually two dependencies: sympy and yaml . The manager of the hosting project needs to keep track of dolo development. (cf the new/old sympy story)
-- option 2. is quite easy for us and dead easy for the end-user (except he needs to wait for the installation to proceed)
+- option 2. is quite easy for us and extremely easy for the end-user (except he needs to wait for the installation to proceed)
 - 2. and 4. look unrealistic to me
 - option 0. (pyinstaller of cx_freeze) : we can't say unless we have tested it on many linux platforms . On my computer [pablo], it never worked...
 
@@ -46,5 +46,5 @@ Comments:
 Additional targets
 ==================
 - We need to organize a testsuites to see that we don't introduce regressions in the generated matlab files.
-- It should be easy to call dolo's preprocessor from matlab/octave or julia. This involves finding the good dolo executable (.py or not), dealing with file separator and so on, ensuring that environment variables point to the right virtualenv (very tricky under matlab).
+- It should be easy to call dolo's preprocessor from matlab/octave or julia. This involves finding the good dolo executable (.py or not), dealing with file separator and so on, ensuring that environment variables point to the right virtualenv (maybe tricky under matlab).
 - We probably want to distribute matlab files that simplify this invocation and matlab files to install dolo from within matlab (consider porting them from RECS)
