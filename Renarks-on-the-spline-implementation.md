@@ -69,4 +69,4 @@ then
 
 `gcc -pthread -shared eval_cubic_splines_cython.o -L/home/pablo/.local/opt/anaconda/lib -lpython2.7 -o eval_cubic_splines_cython.so`
 
-Open question: this can be done with a setup script but what happens when the splines lib are then incorporated somewhere else as a submodule.
+Open question: how to to incorporate the splines package as a submodule ? Add a setup.py file ?
