@@ -1,0 +1,59 @@
+# Version 0.5
+
+All current features with complete documentation.
+
+
+# Version 1.0
+
+GUI
+value function iteration
+discrete models
+
+
+# Ideas for development projects
+
+## GUIS
+
+- GUI (0)
+
+A simple qt application to launch a notebook server and edit them. The goal is just to get rid of the current workflow (open a console, open the browser, ...)
+This would be released as a standalone application.
+
+- GUI (1)
+
+Use IPython widgets to include edit a model from within the notebook.
+
+- GUI (2)
+
+Build a self contained qt application to edit a model, solve it, and produce standard outputs.
+
+## Others
+
+
+- a nonlinear optimizer (of general interest: would not stay in dolo).
+
+We need a simple implementation of a constrained nonlinear optimizer, that we can efficiently compile with numba. We could take either write it from scratch or get inspiration from julia/optim.jl or the code included in scipy.
+An alternative would be to write a vectorized version or to provide a low-overhead wrapper for a low-level library.
+
+- value function iteration
+
+Write an efficient vfi solver. Since we need to iterate on ever points we need the nonlinear optimizer first.
+
+
+- modfile parser
+
+There should be a robust way to import dynare's modfiles. A clean implementation would define the modfile grammar and use a lexer to parse the modfile.
+
+- efficient symbolic derivation
+
+Former versions used sympy to differentiate equations. The computational cost of second-order expansion for bigger models was prohibitive. We should be (almost) as fast as Dynare's preprocessor.
+Ideas: experiment with direct AST differentiation and compare speed with sympy
+
+- extend YAML specification
+
+Here the goal consists in proposing extension of the YAML files. 
+
+    define a discrete state model
+    define heterogeneous agents models
+    
+
