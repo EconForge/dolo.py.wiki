@@ -29,8 +29,9 @@ An alternative would be to write a vectorized version or to provide a low-overhe
 
 - value function iteration
 
-Write an efficient vfi solver. Since we need to iterate on ever points we need the nonlinear optimizer first.
+Write an efficient vfi solver. Since we need to iterate on ever points we need the nonlinear optimizer first. Alternative, implement DSS approach.
 
+- consider alternative solution algorithms: PEA, endogenous grids, ergodic sets...
 
 - modfile parser
 
