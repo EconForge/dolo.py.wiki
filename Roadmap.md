@@ -4,34 +4,7 @@
 
 - GUI (0)
 
-A simple qt application to launch a notebook server and edit the notebooks. The goal is to simplify the current workflow (open a console, open the browser, ...). It should embed a simple text editor too. This would be released as a standa
-
-Browse code
-
-Corrected link to documentation in README.
-
-    master
-
-commit d5ba30b99e250391ffb77a54b41376d8867c235e 1 parent b2ecdd3
-Pablo Winant albop authored a minute ago
-
-Showing 1 changed file with 1 addition and 1 deletion.
-2  README
-... 	... 	@@ -1 +1 @@
-1 	  	-Complete documentation with installation instruction, available at http://albop.github.com/dolo/
-  	1 	+Complete documentation with installation instruction, available at http://econforge.github.com/dolo/
-0 comments on commit d5ba30b
-Pablo Winant
-
-    Write
-    Preview
-
-Parsed as Markdown Edit in fullscreen
-
-Attach images by dragging & dropping or selecting them.
-
-You're receiving notifications because you're subscribed to this repository.
-lone application.
+A simple qt application to launch a notebook server and edit the notebooks. The goal is to simplify the current workflow (open a console, open the browser, ...). It should embed a simple text editor too. This would be released as a standablone application.
 
 - GUI (1)
 
