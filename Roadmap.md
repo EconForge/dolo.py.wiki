@@ -4,7 +4,7 @@
 
 - GUI (0)
 
-A simple qt application to launch a notebook server and edit them. The goal is just to get rid of the current workflow (open a console, open the browser, ...)
+A simple qt application to launch a notebook server and edit them. The goal is jsimplify the current workflow (open a console, open the browser, ...)
 This would be released as a standalone application.
 
 - GUI (1)
