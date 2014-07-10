@@ -70,9 +70,9 @@ There should be a robust way to import dynare's modfiles. A clean implementation
 Former versions used sympy to differentiate equations. The computational cost of second-order expansion for bigger models was prohibitive. We should be (almost) as fast as Dynare's preprocessor.
 Ideas: experiment with direct AST differentiation and compare speed with sympy
 
-- restore solution statefree models
+- restore solution of statefree models
 
-`Statefree` models are Dynare-style models, without distinction between states and controls. The only distinction is between predetermined and non-predetermined. This was removed from dolo after the rewrite of the model object.
+`Statefree` models are Dynare-style models, without distinction between states and controls. The only distinction is between predetermined and non-predetermined. This was removed from dolo after the rewrite of the model object. It depends on the two former points.
 
 
 - advanced mode for model definition:
