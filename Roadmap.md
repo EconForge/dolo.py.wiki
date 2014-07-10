@@ -1,15 +1,3 @@
-# Version 0.5
-
-All current features with complete documentation.
-
-
-# Version 1.0
-
-GUI
-value function iteration
-discrete models
-
-
 # Ideas for development projects
 
 ## GUIS
@@ -69,4 +57,16 @@ Here the goal consists in proposing extension of the YAML files.
     define a discrete state model
     define heterogeneous agents models
     
+# Milestones
+
+## Version 0.5
+
+All current features with complete documentation.
+
+
+## Version 1.0
+
+GUI
+value function iteration
+discrete models
 
