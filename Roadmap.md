@@ -27,6 +27,10 @@ Use IPython widgets to include edit a model from within the notebook.
 
 Build a self contained qt application to edit a model, solve it, and produce standard outputs.
 
+## Examples
+
+Look at examples from the quant-econ website that can be replicated using dolo.
+
 ## Others
 
 
