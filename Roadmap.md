@@ -49,6 +49,15 @@ There should be a robust way to import dynare's modfiles. A clean implementation
 Former versions used sympy to differentiate equations. The computational cost of second-order expansion for bigger models was prohibitive. We should be (almost) as fast as Dynare's preprocessor.
 Ideas: experiment with direct AST differentiation and compare speed with sympy
 
+- advanced mode for model definition:
+
+Define a decorator such that the following becomes valid when defining model functions. 
+   
+    @model.fun
+    def transition():
+        s = s(-1) + e
+        k = k(-1)*(1-delta)
+
 - extend YAML specification
 
 Here the goal consists in proposing extension of the YAML files. 
