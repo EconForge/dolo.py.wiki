@@ -1,5 +1,5 @@
 
-# DRIMS Model classification
+# Dolo Model Classification
 
 ## Dynare models
 
