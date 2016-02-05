@@ -16,8 +16,9 @@ Here is a tentative yaml file describing the problem to solve: https://github.co
 5. redo 2-3-4 for various values of the free parameter to be adjusted until the residuals are 0. This outer loop can be done many ways. I suggest grid search for the first try so that we can plot the residuals.
 
 ## More efficient phase (output can be compared with the former phase, which is still usefull for debugging anyway).
-2'/ solve the model for many parameters at once in a vectorized way
-3'/ simulate the solutions of many model values at once
+
+2. solve the model for many parameters at once in a vectorized way
+3. simulate the solutions of many model values at once
 
 ## In the process, some simple tasks which will increase happiness:
 
@@ -27,5 +28,6 @@ Here is a tentative yaml file describing the problem to solve: https://github.co
 - think about algorithmic improvements
 
 ## Quick hacks:
+
 - for `s = 'i -> i/n*0.1'` one could do: `fun = eval( 'lambda {}: {}'.format( *str.split(s,'->')) )`
 - for: `sum([i,j], m[i,j]-c[i,j])` one can redo the lambda trick or rewrite `s = "sum(m-c)"` and use numexpr.evaluate(s) which produces the desired answer when m and c are 2d matrices
